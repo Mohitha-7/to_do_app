@@ -1,0 +1,117 @@
+body {
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    /* Soft Lilac Gradient Background */
+    background: linear-gradient(135deg, #e6e6fa 0%, #d8bfd8 100%);
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: 100vh;
+    margin: 0;
+    padding-top: 50px;
+}
+
+.container {
+    background: #ffffff;
+    padding: 2.5rem;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    width: 90%;
+    max-width: 450px;
+}
+
+h1 { 
+    text-align: center; 
+    color: #6a5acd; /* Slate Blue/Purple */
+    margin-bottom: 1.5rem;
+    font-weight: 600;
+}
+
+.input-section {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 25px;
+}
+
+input {
+    flex: 1;
+    padding: 12px 15px;
+    border: 2px solid #f0e6ff;
+    border-radius: 12px;
+    outline: none;
+    transition: border-color 0.3s;
+}
+
+input:focus {
+    border-color: #9370db; /* Medium Purple */
+}
+
+/* The "Add" Button */
+#addBtn {
+    padding: 12px 20px;
+    background-color: #9370db;
+    color: white;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background 0.3s, transform 0.2s;
+}
+
+#addBtn:hover {
+    background-color: #8a2be2;
+    transform: translateY(-2px);
+}
+
+ul { 
+    list-style: none; 
+    padding: 0; 
+}
+
+li {
+    background: #fdfbff;
+    border: 1px solid #f0e6ff;
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 15px;
+    border-radius: 12px;
+    transition: all 0.3s ease;
+}
+
+li:hover {
+    box-shadow: 0 4px 12px rgba(147, 112, 219, 0.15);
+}
+
+.task-text {
+    color: #4b0082; /* Indigo */
+    font-size: 16px;
+}
+
+.actions {
+    display: flex;
+    gap: 8px;
+}
+
+.actions button {
+    padding: 6px 12px;
+    font-size: 13px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: opacity 0.2s;
+}
+
+.edit-btn { 
+    background-color: #e6e6fa; /* Lavender */
+    color: #6a5acd; 
+}
+
+.delete-btn { 
+    background-color: #ffe4e1; /* Misty Rose */
+    color: #cd5c5c; 
+}
+
+.edit-btn:hover, .delete-btn:hover {
+    filter: brightness(0.95);
+}
